@@ -5,8 +5,13 @@ description = "DNA methylation changes in colon cancer: TCGA discovery, GEO vali
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
 dependencies = [
-  "numpy", "pandas", "scipy", "statsmodels", "scikit-learn>=1.10",
-  "matplotlib", "pyarrow", "requests",
+  "numpy",
+  "pandas",
+  "scipy",
+  "scikit-learn>=1.10",
+  "matplotlib",
+  "pyarrow",
+  "requests",
 ]
 
 [dependency-groups]
