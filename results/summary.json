@@ -1,0 +1,102 @@
+{
+  "probes": {
+    "on_array": 485577,
+    "cpg_probes": 482421,
+    "not_masked": 453088,
+    "autosomal": 442224,
+    "low_missing": 394278
+  },
+  "pairs": 38,
+  "pca_explained": [
+    0.30566108118638263,
+    0.09735154503866557
+  ],
+  "cpgs": {
+    "tested": 394278,
+    "fdr_only": 189497,
+    "hyper": 19325,
+    "hypo": 21817,
+    "prior_df": 2.442513173254941
+  },
+  "context_percent": {
+    "Island": {
+      "tested": 130210,
+      "hyper": 10.261116657706781,
+      "hypo": 0.4323784655556409
+    },
+    "Shore": {
+      "tested": 94124,
+      "hyper": 4.691683311376482,
+      "hypo": 3.2680294080149586
+    },
+    "Shelf": {
+      "tested": 35204,
+      "hyper": 0.9998863765481196,
+      "hypo": 8.013293943870014
+    },
+    "Open sea": {
+      "tested": 134740,
+      "hyper": 0.8876354460442333,
+      "hypo": 11.397506308445896
+    }
+  },
+  "regions": {
+    "candidates": 2887,
+    "significant": 1608,
+    "hyper": 1454,
+    "hypo": 154,
+    "largest_null_area": 4.1801605224609375,
+    "permutations_with_any_region": 114
+  },
+  "go": {
+    "hyper_promoter_genes": 1395,
+    "annotated": 829,
+    "terms_tested": 3565,
+    "terms_significant": 251
+  },
+  "expression": {
+    "rna_pairs": 19,
+    "tumours_correlated": 38,
+    "genes_tested": 505,
+    "hyper_genes": 471,
+    "hyper_lower_expression": 225,
+    "hyper_higher_expression": 88,
+    "silencing_before_purity": 117,
+    "silencing_pattern": 38
+  },
+  "geo_groups": {
+    "cancer": 64,
+    "adenoma": 42,
+    "normal-C": 24,
+    "normal-H": 17
+  },
+  "replication": {
+    "adenoma": {
+      "regions_measured": 1608,
+      "regions_replicated": 1601,
+      "regions_same_direction": 1607,
+      "cpg_effect_correlation": 0.8950651021026352,
+      "same_direction_uncalled_cpgs": 0.7092848081192515
+    },
+    "cancer": {
+      "regions_measured": 1608,
+      "regions_replicated": 1608,
+      "regions_same_direction": 1608,
+      "cpg_effect_correlation": 0.9387091713221503,
+      "same_direction_uncalled_cpgs": 0.7368549227493091
+    }
+  },
+  "negative_controls": {
+    "shuffled_labels": 0.0,
+    "shuffled_probes": 0.3307835820895522
+  },
+  "classifier": {
+    "candidate_probes": 302561,
+    "selected_probes": 200,
+    "nonzero_weights": 117,
+    "cancer_auc": 0.9942835365853658,
+    "cancer_balanced_accuracy": 0.921875,
+    "adenoma_auc": 0.9872241579558653,
+    "adenoma_balanced_accuracy": 0.9404761904761905
+  }
+}

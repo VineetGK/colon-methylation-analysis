@@ -1,0 +1,20 @@
+[project]
+name = "methylscope"
+version = "0.1.0"
+description = "DNA methylation changes in colon cancer: TCGA discovery, GEO validation"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy", "pandas", "scipy", "statsmodels", "scikit-learn>=1.10",
+  "matplotlib", "pyarrow", "requests",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[project.scripts]
+methylscope = "methylscope.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
